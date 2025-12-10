@@ -23,4 +23,4 @@ spec:
   tls:
     - hosts:
         - www.dailybitestories.info
-      secretName: shackverse-co-tls
+      secretName: dailybitestories-co-tls
